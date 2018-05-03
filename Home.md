@@ -1,9 +1,8 @@
 Welcome to the DynamicDividend wiki!
 
-# DynamicDividend
-Dynamic Dividend: A smart contract-mediated participation in Ethscape’s “GDP”
+# Dynamic Dividend: A smart contract-mediated participation in Ethscape’s “GDP”
 
-THE IDEA
+## THE IDEA
 The basic idea for the Dynamic Dividend ("DD") is a "social dividend" rather than a Universal Basic Income, as no minimum is guaranteed.
 
 However the original idea goes back to Thomas Paine (1795) and Georgists/Commons theorists.It has since been developed in paralell with the thinking on a Universal Basic Income and its socio-political justifications are broadly the same:
@@ -13,7 +12,7 @@ However the original idea goes back to Thomas Paine (1795) and Georgists/Commons
 - Non-market production (arts, literature, research, open source software, “passion projects” etc) should increase
 - “AI/robot argument”: jobs in industry and most services will disappear anyhow as result of AI and robotisation
 
-BASIC IMPLEMENTATION
+## BASIC IMPLEMENTATION
 In a basic implementation, the DD smart contract would periodically rebalance all individual wallets as follows:
 - By looking up each individual wallet’s balance at the end of the period;
 - Then, calculating the individual dividend as a fix % (x) over the sum of all wallet balances before adjustment; 
@@ -34,7 +33,7 @@ A basic formulation would be:
 
 
 
-Further research:
+## FURTHER RESEARCH
 Game theoretic: e.g. incentive to reduce wallet to level where wallet becomes “subsidised”
 Economic e.g. difficult to exclude non-esc holders from accessing non-scarce non-market produced goods
 Technology: smart contract layer and scaling
