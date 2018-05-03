@@ -30,7 +30,7 @@ A basic formulation would be:
 
 ![Formula](https://ethizens.mystagingwebsite.com/wp-content/uploads/2018/05/Screen-Shot-2018-05-03-at-9.58.13-AM.png)
 
-##ISSUES TO RESEARCH
+## FURTHER RESEARCH TOPICS
 - Game theoretic: e.g. incentive to reduce wallet to level where wallet becomes “subsidised”
 - Economic e.g. how to prevent free-riding non-scarce non-market produced goods
 - Technology: smart contract layer and scaling, governance issues related to change of "tax rate"
