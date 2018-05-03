@@ -24,16 +24,15 @@ The variables are:
 - TWB(t-1) = Previous Total Wallet Balances
 - TWB(t) = New Total Wallet Balances: (TWB(t-1) + ∑ITx(t)
 - D = Dividend over Period: ∑ITx(t) * x
-- Individual Wallet Balance IWB(t)*
-* before DD adjustment
+- Individual Wallet Balance IWB(t) (this is before DD adjustment).
 
 A basic formulation would be:
 
+![Formula](https://ethizens.mystagingwebsite.com/wp-content/uploads/2018/05/Screen-Shot-2018-05-03-at-9.58.13-AM.png)
 
+##ISSUES TO RESEARCH
+- Game theoretic: e.g. incentive to reduce wallet to level where wallet becomes “subsidised”
+- Economic e.g. how to prevent free-riding non-scarce non-market produced goods
+- Technology: smart contract layer and scaling, governance issues related to change of "tax rate"
 
-
-
-## FURTHER RESEARCH
-Game theoretic: e.g. incentive to reduce wallet to level where wallet becomes “subsidised”
-Economic e.g. difficult to exclude non-esc holders from accessing non-scarce non-market produced goods
-Technology: smart contract layer and scaling
+Join the debate [here](https://gitter.im/Ethscape-org/DynamicDividend)
