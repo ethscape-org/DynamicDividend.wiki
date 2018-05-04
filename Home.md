@@ -6,6 +6,6 @@ However, only if we go beyond the creation of an open-source code repository of 
  
 **Our ultimate product therefore has to be a country, in the tradition of other nation building projects but without the fatal flaw of terrestrial territory.**
 
-That is why we work on Ethereum as the only “sovereign-grade”, censorship-resistant public chain for our purpose. 
+That is why we work on Ethereum as the only “sovereign-grade”, censorship-resistant public chain fit for our purpose. 
 
 This is also why we hope we can appeal to all members of the Ethereum developer community who are looking for more political fulfilment in their development work, as well as members of the international law community who are challenged by the idea of a first-of-its-kind sovereign polity on blockchain without territory, tax or fiat money.
