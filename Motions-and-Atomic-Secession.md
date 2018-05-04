@@ -10,5 +10,6 @@ In the same way you exercised your Atomic Secession right at the Motion level in
 Most Ethizen rights and obligations will be parametered at the Motion smart contract level which comes with a guarantee of Atomic Secession.
 
 At the Constitutional level, we advocate a balance between a small kernel of “tightly coupled” algorithmic blockchain voting and informal governance practices, in recognition that Governance is not a “design problem” but a human process*, built upon a “multifactorial consensus”.**
-[*](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)
-[**](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/) 
+
+* [https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)
+** [http://vitalik.ca/general/2017/12/17/voting.html](http://vitalik.ca/general/2017/12/17/voting.html) and also [https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/)
