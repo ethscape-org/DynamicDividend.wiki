@@ -1,0 +1,8 @@
+Example: the Nomadic School Motion
+A group of Ethizens table a Motion to pool funds towards an online, “nomadic” schooling system. They feel the current school system ties them too much to one place and they’d rather spend their year in different locations.
+As Ethizen, the way you positively vote is by funding a Motion. In a way, every Motion is an ICO offered to all Ethizens. 
+As you don’t have children, you don’t contribute.There is no negative vote: by not contributing, you exercised your Atomic Secession right at the Motion level.
+The school project materialises and is a runaway success, showing solid profitability shortly after launch. However since you did not contribute you don’t share in its financial upside. Neither were you forced to foot the bill for a service you’d never use. 
+
+Atomic Secession 
+In the same way you exercised your Atomic Secession right at the Motion level in above example, the Ethscape equivalent of “voting with one’s feet” and leave Ethscape altogether would be to simply rescind Ethizenship by emptying your wallet of esc tokens.
