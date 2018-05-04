@@ -6,3 +6,9 @@ The school project materialises and is a runaway success, showing solid profitab
 
 Atomic Secession 
 In the same way you exercised your Atomic Secession right at the Motion level in above example, the Ethscape equivalent of “voting with one’s feet” and leave Ethscape altogether would be to simply rescind Ethizenship by emptying your wallet of esc tokens.
+
+Most Ethizen rights and obligations will be parametered at the Motion smart contract level which comes with a guarantee of Atomic Secession.
+
+At the Constitutional level, we advocate a balance between a small kernel of “tightly coupled” algorithmic blockchain voting and informal governance practices, in recognition that Governance is not a “design problem” but a human process*, built upon a “multifactorial consensus”.**
+[*](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)
+[**](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/) 
