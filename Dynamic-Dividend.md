@@ -1,5 +1,3 @@
-Welcome to the DynamicDividend wiki!
-
 # Dynamic Dividend: A smart contract-mediated participation in Ethscape’s “GDP”
 
 ## THE IDEA
