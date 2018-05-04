@@ -1,1 +1,1 @@
-Register [here](http://eepurl.com/dsg7qH) as one of the first settlers of Ethscape and receive FREE esc tokens.
+### Register [here](http://eepurl.com/dsg7qH) as one of the first settlers of Ethscape and receive FREE esc tokens.
