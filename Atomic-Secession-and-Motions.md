@@ -1,13 +1,35 @@
 ATOMIC SECESSION AND MOTIONS
 
+Governance in increasingly becoming a focus area for Ethereum and 
+
+At a fundamental level, the right to vote with one's feet needs to be guaranteed.  In the real world, this is not always the case: after Eduardo Savarin of Facebook founder fame tore up his American passport to escape US taxes on his shares in the company, the US Government introduced an "exit tax" to prevent future deserters.  
+
+The issue with such desertion is that it lacks granularity: it essentially is a blanket rejection of all laws that apply as to a passportholder of a country or 
+
+a result of holding a p[assport pr , typically by physical 
+protestation against 
+act of seccession Voting with ones feet 
+
 "Atomic secession right” is the right, at the individual wallet holder level, to opt out from the obligations - but also the possible benefits - from projects proposed by Ethizens by way of Motions.
 
 We sought to significantly simplify how Motions 
 
-
+Coin-weighted voting has some shortcomings.  Remedies:
+- Long-term node operates MEDIUM difficulty to oraclise
+- Long-term bonded validators EASY
+- Long term hodlers EASY
+- Parachain operators MEDIUM
+- Dapp teams HARD
+- Client implementors HARD
 
  adopted by decisions taken by the majority of other Ethizens.
+Polkadat referenda lock uo a bit of tokens, only return when voted upon.  People who tabled stupid proposals lose money. 
 
+Adaptive Quorum Biasing: on strict quorum, but increase bar. 
+
+Formula: Positive turnout bias: aye time square root > nay
+
+   
 
 Ethscape significantly simplifies how voting takes place on
 
