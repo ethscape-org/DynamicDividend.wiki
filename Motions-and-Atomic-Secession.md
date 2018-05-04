@@ -11,5 +11,5 @@ Most Ethizen rights and obligations will be parametered at the Motion smart cont
 
 At the Constitutional level, we advocate a balance between a small kernel of “tightly coupled” algorithmic blockchain voting and informal governance practices, in recognition that Governance is not a “design problem” but a human process(1), built upon a “multifactorial consensus” (2).
 
-(1) [https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)
+(1) [https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)<br>
 (2) [http://vitalik.ca/general/2017/12/17/voting.html](http://vitalik.ca/general/2017/12/17/voting.html) and also [https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/)
