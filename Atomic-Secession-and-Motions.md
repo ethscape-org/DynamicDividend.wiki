@@ -1,6 +1,6 @@
 # ATOMIC SECESSION AND MOTIONS
 
-Governance in increasingly becoming a focus area for Ethereum, as Gavin Wood's efforts with [Polkadot](https://github.com/paritytech/polkadot/wiki/Governance) shows.  
+Governance in increasingly becoming a focus area for Ethereum, as Gavin Wood's efforts with [Polkadot](https://github.com/paritytech/polkadot/wiki/Governance) show.  
 
 Governance is hard, and good governance harder still. Some basic principles can help simplify the many ways in which governance can be parametred:  
 
