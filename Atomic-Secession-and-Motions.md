@@ -1,4 +1,4 @@
-ATOMIC SECESSION AND MOTIONS
+# ATOMIC SECESSION AND MOTIONS
 
 Governance in increasingly becoming a focus area for Ethereum, as Gavin Wood's efforts with [Polkadot](https://github.com/paritytech/polkadot/wiki/Governance) shows.  
 
