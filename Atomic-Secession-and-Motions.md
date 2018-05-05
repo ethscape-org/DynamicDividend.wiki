@@ -2,9 +2,7 @@
 
 Governance in increasingly becoming a focus area for Ethereum, as Gavin Wood's efforts with [Polkadot](https://github.com/paritytech/polkadot/wiki/Governance) show.  
 
-Governance is hard, and good governance harder still. Some basic principles can help simplify the many ways in which governance can be parametred:  
-
-1.  Voting with one's feet
+Governance is hard, and good governance harder still. Some basic principles can help simplify the many ways in which governance can be parametred.  
 
 At a fundamental level, the right to vote with one's feet should be inalienable to avoid coercion.  In the real world, this is not always the case: after Eduardo Savarin (of Facebook founder fame) tore up his American passport to escape US taxes on his shares in the company, the US Government introduced an "exit tax" to prevent future deserters.  
 
@@ -26,5 +24,5 @@ Vitalik framed the tension between a small kernel of “tightly coupled” algor
 
 We will use their contributions as a starting point for further examination of governance practices and update this Wiki as we go along in our analysis.
 
-(1) [http://vitalik.ca/general/2017/12/17/voting.html](http://vitalik.ca/general/2017/12/17/voting.html) and also [https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/)
+(1) [http://vitalik.ca/general/2017/12/17/voting.html](http://vitalik.ca/general/2017/12/17/voting.html) and also [https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/)<br>
 (2) [https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca](https://medium.com/@Vlad_Zamfir/against-on-chain-governance-a4ceacd040ca)<br>
